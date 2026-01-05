@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Chat UI</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">I</div>
+    <div class="nav-item"></div>
+    <div class="nav-item"></div>
+    <div class="nav-item"></div>
+  </aside>
+
+  <!-- Chat List -->
+  <section class="chat-list">
+    <div class="chat-list-header">
+      <h2>Messages</h2>
+      <input type="text" placeholder="Search chats">
+    </div>
+
+    <div class="chat active">
+      <div class="avatar online"></div>
+      <div class="chat-info">
+        <p class="name">Imran</p>
+        <p class="msg">kk done</p>
+      </div>
+      <span class="time">2m</span>
+    </div>
+
+    <div class="chat">
+      <div class="avatar"></div>
+      <div class="chat-info">
+        <p class="name">Frndd</p>
+        <p class="msg">ok</p>
+      </div>
+      <span class="time">1h</span>
+    </div>
+  </section>
+
+  <!-- Chat Area -->
+  <main class="chat-area">
+    <header class="chat-header">
+      <div class="user">
+        <div class="avatar online"></div>
+        <div>
+          <p class="name">Imran</p>
+          <span class="status">Online</span>
+        </div>
+      </div>
+      <div class="actions">⋮</div>
+    </header>
+
+    <div class="messages">
+      <div class="message received">
+        Heyy
+        <span>09:20</span>
+      </div>
+
+      <div class="message sent">
+        Solluu
+        <span>09:22</span>
+      </div>
+
+      <div class="message received">
+        Google form vanthuruku fill pannu
+        <span>09:23</span>
+      </div>
+            <div class="message sent">
+        kk done
+        <span>09:24</span>
+      </div>
+    </div>
+
+    <div class="input-area">
+      <input type="text" placeholder="Type a message">
+      <button>Send</button>
+    </div>
+  </main>
+
+</div>
+
+</body>
+</html>
